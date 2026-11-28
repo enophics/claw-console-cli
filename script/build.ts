@@ -90,7 +90,7 @@ await Bun.write(
         "coding-agent",
         "policy",
       ],
-      homepage: "https://claw.ai/console/integrations/claude-code",
+      homepage: "https://claw.sc/console/integrations/claude-code",
       // npm's trusted publishing checks this against the repository that publishes.
       repository: {
         type: "git",

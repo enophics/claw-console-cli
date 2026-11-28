@@ -19,7 +19,7 @@ Node bundle (`script/build.ts`) and as eleven signed standalone binaries (`scrip
 - `src/credentials.ts`, `src/store.ts`: the sign-in and the CLI's data directory.
 - `src/install.ts`, `src/update/`: where setup installs the CLI, self-update, signature checks and rollback.
 - `install`, `install.ps1`: the standalone installers, from `production` on `raw.githubusercontent.com` until Console
-  serves them at `https://claw.ai/console/install[.ps1]` (RELEASING.md, "The installers").
+  serves them at `https://claw.sc/console/install[.ps1]` (RELEASING.md, "The installers").
 - `.github/release/`: the release scripts. Jobs holding secrets run only these.
 - `test/support/`: the stand-in Console and release service every test runs against.
 

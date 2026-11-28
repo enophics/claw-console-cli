@@ -2,7 +2,7 @@
 # Enophic's release service, checks its size and SHA-256 and, for a stable or beta release, its Authenticode signature
 # (Enophic's Artifact Signing certificate),
 # runs its self-test, then hands over to it. Its `setup` installs it where agents run it, connects the agent and keeps
-# it up to date. To be served at https://claw.ai/console/install.ps1; the PowerShell twin of ./install. Ported from
+# it up to date. To be served at https://claw.sc/console/install.ps1; the PowerShell twin of ./install. Ported from
 # enophics/browse's install.ps1 (2b6194cf).
 #
 #   & ([scriptblock]::Create((irm https://raw.githubusercontent.com/enophics/claw-console-cli/production/install.ps1))) setup claude-code

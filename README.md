@@ -1,7 +1,7 @@
 # @clawers/console
 
-<a href="https://claw.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="https://claw.ai/brand/badges/claw-built-with-g-dark-20.svg"><img alt="Built with Claw" src="https://claw.ai/brand/badges/claw-built-with-g-light-20.svg" height="20" /></picture></a>
-<a href="https://claw.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="https://claw.ai/brand/badges/claw-works-with-g-dark-20.svg"><img alt="Works with Claw" src="https://claw.ai/brand/badges/claw-works-with-g-light-20.svg" height="20" /></picture></a>
+<a href="https://claw.sc"><picture><source media="(prefers-color-scheme: dark)" srcset="https://claw.sc/brand/badges/claw-built-with-g-dark-20.svg"><img alt="Built with Claw" src="https://claw.sc/brand/badges/claw-built-with-g-light-20.svg" height="20" /></picture></a>
+<a href="https://claw.sc"><picture><source media="(prefers-color-scheme: dark)" srcset="https://claw.sc/brand/badges/claw-works-with-g-dark-20.svg"><img alt="Works with Claw" src="https://claw.sc/brand/badges/claw-works-with-g-light-20.svg" height="20" /></picture></a>
 
 Connects Claude Code, Pi, Codex, DeepSeek Harness, Hermes Agent and OpenClaw to an Claw Console workspace. They then
 use the workspace's models and any MCP servers, skills and instructions it has, and their tool calls follow the
@@ -191,10 +191,10 @@ npx @clawers/console logout                       # Sign out
 To use a personal or service account key instead of signing in, for example in CI, set `CLAW_API_KEY`.
 `npx @clawers/console help` lists every command.
 
-The guides for [Claude Code](https://claw.ai/console/integrations/claude-code),
-[Codex](https://claw.ai/console/integrations/codex), [Pi](https://claw.ai/console/integrations/pi),
-[DeepSeek Harness](https://claw.ai/console/integrations/deepseek-harness) and
-[Hermes Agent](https://claw.ai/console/integrations/hermes) explain what setup changes and how workspace policies
+The guides for [Claude Code](https://claw.sc/console/integrations/claude-code),
+[Codex](https://claw.sc/console/integrations/codex), [Pi](https://claw.sc/console/integrations/pi),
+[DeepSeek Harness](https://claw.sc/console/integrations/deepseek-harness) and
+[Hermes Agent](https://claw.sc/console/integrations/hermes) explain what setup changes and how workspace policies
 apply to each agent.
 
 ## Building from source

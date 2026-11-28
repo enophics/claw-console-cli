@@ -1854,7 +1854,7 @@ Options:
                             (or set CLAW_CONSOLE_HARNESS)
 
 Set CLAW_API_KEY to use a personal or service account key instead of signing in.
-Set CLAW_CONSOLE_SERVER to use a Console other than https://claw.ai/console.
+Set CLAW_CONSOLE_SERVER to use a Console other than https://claw.sc/console.
 Set CLAW_CONSOLE_AUTO_UPDATE=off to stop installs from updating themselves.
 `
 }

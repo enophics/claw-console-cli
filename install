@@ -1,7 +1,7 @@
 #!/bin/sh
 # Installs the Claw Console CLI without Node: downloads the claw-console binary for this computer from Enophic's
 # release service, checks its size, SHA-256 and signature, runs its self-test, then hands over to it. Its `setup`
-# installs it where agents run it, connects the agent and keeps it up to date. To be served at https://claw.ai/console/install;
+# installs it where agents run it, connects the agent and keeps it up to date. To be served at https://claw.sc/console/install;
 # `npx @clawers/console setup <agent>` does the same with Node. Ported from enophics/browse's install (2b6194cf).
 #
 #   curl -fsSL https://raw.githubusercontent.com/enophics/claw-console-cli/production/install | sh -s -- setup claude-code

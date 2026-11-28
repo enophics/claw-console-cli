@@ -38,7 +38,7 @@ export {
 }
 
 /** The Console a sign-in or key uses when none is named. */
-export const defaultServer = "https://claw.ai/console"
+export const defaultServer = "https://claw.sc/console"
 
 /** A device sign-in's tokens and the member and workspace it acts as. */
 export const OAuth = Schema.Struct({

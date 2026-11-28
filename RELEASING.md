@@ -112,9 +112,9 @@ back. On a member's machine, a build whose hooks crash three times in a row also
 
 ## The installers
 
-`install` and `install.ps1` will be served at `https://claw.ai/console/install` and
-`https://claw.ai/console/install.ps1` once Console's proxy for them ships, from this repository's `production`
-branch. Until then, link to them on `raw.githubusercontent.com`, as the README does, and not to `claw.ai`.
+`install` and `install.ps1` will be served at `https://claw.sc/console/install` and
+`https://claw.sc/console/install.ps1` once Console's proxy for them ships, from this repository's `production`
+branch. Until then, link to them on `raw.githubusercontent.com`, as the README does, and not to `claw.sc`.
 
 ## If a publish fails partway
 

@@ -2,7 +2,7 @@
 # A smoke test against a real Console, opt-in and never run in CI: signs in with the caller's CLAW_API_KEY (a
 # service account key for a test workspace) and runs `sync`, `status --json`, `token`, a policy `check` and
 # `setup openclaw` from source.
-# CLAW_CONSOLE_SERVER picks the Console (https://claw.ai/console by default). HOME is a temporary directory,
+# CLAW_CONSOLE_SERVER picks the Console (https://claw.sc/console by default). HOME is a temporary directory,
 # so nothing touches your own sign-in or agent configs. From the repository root:
 #   CLAW_API_KEY=... bash script/e2e/live-smoke.sh
 set -euo pipefail

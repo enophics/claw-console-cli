@@ -126,7 +126,7 @@ test("keeps Pi's protocol settings for a model Pi ships, with the Console's name
     name: "Claude Opus 5.5 (Zen)",
     api: "anthropic-messages",
     provider: "claw",
-    baseUrl: "https://claw.ai/inference/anthropic",
+    baseUrl: "https://claw.sc/inference/anthropic",
     reasoning: true,
     input: ["text", "image"],
     cost: { input: 5, output: 25, cacheRead: 0.5, cacheWrite: 6.25 },

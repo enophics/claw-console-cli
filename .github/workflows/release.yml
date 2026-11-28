@@ -335,7 +335,7 @@ jobs:
           timestamp-rfc3161: http://timestamp.acs.microsoft.com
           timestamp-digest: SHA256
           description: Claw Console CLI
-          description-url: https://claw.ai/console
+          description-url: https://claw.sc/console
           # Its PowerShell module and build tools would otherwise come from a cache any branch's run can write.
           cache-dependencies: false
           exclude-environment-credential: true
