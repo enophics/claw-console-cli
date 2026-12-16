@@ -9,7 +9,7 @@ import type { PolicyEvaluator } from "./policy-evaluator"
 import { SettingsFile } from "./settings-file"
 
 /**
- * What setup's OpenClaw plugin pipes to `hook openclaw` from `before_tool_call` (docs.openclaw.ai/plugins/hooks/tool-policy):
+ * What setup's OpenClaw plugin pipes to `hook openclaw` from `before_tool_call` (docs.openclaw.sc/plugins/hooks/tool-policy):
  * the tool and its parameters, OpenClaw's host-assigned `toolKind`, the session, the agent and its workspace, which
  * OpenClaw's file and shell tools resolve relative paths against.
  */
@@ -42,7 +42,7 @@ export interface Where {
 
 /**
  * The checks an OpenClaw tool call needs, in Claw's permission vocabulary, all of which must allow it. OpenClaw's
- * tools (docs.openclaw.ai/tools) map to the permission Claw's own tool asks for, with paths named as OpenClaw names
+ * tools (docs.openclaw.sc/tools) map to the permission Claw's own tool asks for, with paths named as OpenClaw names
  * them (`~` is the home, relative paths are in the agent's workspace):
  * - `exec` → `shell` where it runs (`workdir`), plus `edit` on the files a patch in the command names; Code Mode's
  *   `exec` (`toolKind: "code_mode_exec"`) runs JavaScript no scanner reads, so it's checked as a command that can't be

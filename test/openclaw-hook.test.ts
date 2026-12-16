@@ -8,7 +8,7 @@ import { OpenClawHook } from "../src/openclaw-hook"
 import { PolicyEvaluator } from "../src/policy-evaluator"
 
 // What setup's OpenClaw plugin pipes to `hook openclaw` from `before_tool_call`: OpenClaw's tool name and parameters
-// (docs.openclaw.ai/tools) and the agent's workspace.
+// (docs.openclaw.sc/tools) and the agent's workspace.
 const toolCall = (tool_name: string, tool_input: unknown, tool_kind?: string) =>
   ({ hook_event_name: "before_tool_call", tool_name, tool_input, cwd: "/work/app", tool_kind }) as const
 const where: OpenClawHook.Where = { directory: "/work/app", servers: ["web_search"], home: "/home/ada" }

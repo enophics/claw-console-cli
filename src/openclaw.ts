@@ -516,7 +516,7 @@ function workspaceOf(config: Record<string, unknown>, paths: Paths) {
 }
 
 /**
- * The plugin's manifest (docs.openclaw.ai/plugins/manifest): it loads when the Gateway starts, and owns the
+ * The plugin's manifest (docs.openclaw.sc/plugins/manifest): it loads when the Gateway starts, and owns the
  * `claw-console` provider, whose auth profiles carry the gateway MCP servers' bearers. It serves no models; OpenClaw's
  * own `claw` and `claw-go` do.
  */
